@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "xrayscan",
+  "version": "1.0.0",
+  "name": "XrayScan (anti-xray test)",
+  "environment": "client",
+  "entrypoints": { "client": ["test.xrayscan.XrayScan"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.0", "fabric-api": "*" }
+}
